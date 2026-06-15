@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% extends 'base.html' %}
+{% block content %}
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">
+        Book<span>X</span>
+    </div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search books, author or category...">
+        <button>🔍</button>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Sell Books</a></li>
+        <li><a href="#">My Orders</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+        <button class="login-btn">Login</button>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+
+    <div class="hero-left">
+        <h1>Buy, Sell & Exchange Books</h1>
+
+        <h2>Easy & Trusted</h2>
+
+        <p>
+            Find affordable books from students near you
+            and sell your old books quickly.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="browse-btn">
+                Browse Books
+            </button>
+
+            <button class="sell-btn">
+                Sell Your Book
+            </button>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        📚📚📚
+    </div>
+
+</section>
+
+
+<section class="features">
+
+    <div class="feature-card">
+        <h3>📚 Wide Collection</h3>
+        <p>Thousands of books across categories.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>💰 Best Prices</h3>
+        <p>Affordable books for every student.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>🛡 Easy & Safe</h3>
+        <p>Secure buying and selling experience.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>👥 Student Community</h3>
+        <p>Connect with students nearby.</p>
+    </div>
+
+</section>
+
+{% endblock %}
+
+
+
+</body>
+</html>
